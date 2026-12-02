@@ -163,43 +163,43 @@ def build_index_html() -> str:
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     {COMMON_CSS}
-    .nav {
+    .nav {{
       max-width: 1180px; margin: 0 auto; padding: 1.1rem 1.5rem;
       display: flex; justify-content: space-between; align-items: center; gap: 1rem;
-    }
-    .brand { font-weight: 700; font-size: 1.15rem; display: flex; align-items: center; gap: 0.6rem; }
-    .hero {
+    }}
+    .brand {{ font-weight: 700; font-size: 1.15rem; display: flex; align-items: center; gap: 0.6rem; }}
+    .hero {{
       max-width: 1180px; margin: 1.5rem auto 2.5rem; padding: 2.5rem 1.5rem;
       background: linear-gradient(145deg, var(--surface), var(--surface-2));
       border: 1px solid var(--border); border-radius: 20px; text-align: center;
-    }
-    .hero h1 { font-size: clamp(1.9rem, 4vw, 2.9rem); margin: 0 0 0.8rem; }
-    .hero p { color: var(--muted); max-width: 720px; margin: 0 auto 1.6rem; font-size: 1.08rem; }
-    .actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.8rem; }
-    .progress-bar-wrap {
+    }}
+    .hero h1 {{ font-size: clamp(1.9rem, 4vw, 2.9rem); margin: 0 0 0.8rem; }}
+    .hero p {{ color: var(--muted); max-width: 720px; margin: 0 auto 1.6rem; font-size: 1.08rem; }}
+    .actions {{ display: flex; justify-content: center; flex-wrap: wrap; gap: 0.8rem; }}
+    .progress-bar-wrap {{
       max-width: 520px; margin: 1.6rem auto 0; background: var(--bg);
       border-radius: 999px; height: 10px; overflow: hidden; border: 1px solid var(--border);
-    }
-    .progress-bar-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--success)); transition: width 0.3s; }
-    .progress-label { font-size: 0.9rem; color: var(--muted); margin-top: 0.5rem; }
-    .grid {
+    }}
+    .progress-bar-fill {{ height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--success)); transition: width 0.3s; }}
+    .progress-label {{ font-size: 0.9rem; color: var(--muted); margin-top: 0.5rem; }}
+    .grid {{
       max-width: 1180px; margin: 0 auto 4rem; padding: 0 1.5rem;
       display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.1rem;
-    }
-    .card {
+    }}
+    .card {{
       display: block; background: var(--surface); border: 1px solid var(--border);
       border-radius: 16px; padding: 1.25rem; color: var(--text); transition: transform 0.15s, border-color 0.15s;
-    }
-    .card:hover { transform: translateY(-3px); border-color: var(--accent); text-decoration: none; }
-    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.7rem; }
-    .badge {
+    }}
+    .card:hover {{ transform: translateY(-3px); border-color: var(--accent); text-decoration: none; }}
+    .card-top {{ display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.7rem; }}
+    .badge {{
       background: rgba(56, 189, 248, 0.16); color: var(--accent);
       font-weight: 700; padding: 0.2rem 0.65rem; border-radius: 8px; font-size: 0.85rem;
-    }
-    .done-pill { font-size: 0.8rem; color: var(--success); font-weight: 600; }
-    .card h3 { margin: 0 0 0.4rem; font-size: 1.12rem; }
-    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
-    footer { text-align: center; color: var(--muted); padding: 2rem 1rem; border-top: 1px solid var(--border); }
+    }}
+    .done-pill {{ font-size: 0.8rem; color: var(--success); font-weight: 600; }}
+    .card h3 {{ margin: 0 0 0.4rem; font-size: 1.12rem; }}
+    .card p {{ margin: 0; color: var(--muted); font-size: 0.94rem; }}
+    footer {{ text-align: center; color: var(--muted); padding: 2rem 1rem; border-top: 1px solid var(--border); }}
   </style>
 </head>
 <body>
