@@ -14,10 +14,10 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE_DIR = ROOT / "site"
 
 MODULES = [
-    ("01-slash-commands", "01", "أوامر الـ Slash والإشارات", "إتقان /plan و/goal و/swarm و/schedule وإشارات @"),
+    ("01-slash-commands", "01", "أوامر الـ Slash والإشارات", "إتقان \u2066/plan\u2069 و\u2066/goal\u2069 و\u2066/swarm\u2069 و\u2066/schedule\u2069 وإشارات @"),
     ("02-rules-and-memory", "02", "القواعد والذاكرة", "GEMINI.md وAGENTS.md وأولويات التحميل والميزانية"),
     ("03-skills", "03", "المهارات (Skills)", "بناء SKILL.md والكشف التدريجي Progressive Disclosure"),
-    ("04-subagents-and-swarms", "04", "الوكلاء الفرعيون والأسراب", "research وbrowser و/swarm و/teamwork"),
+    ("04-subagents-and-swarms", "04", "الوكلاء الفرعيون والأسراب", "research وbrowser و\u2066/swarm\u2069 و\u2066/teamwork\u2069"),
     ("05-mcp-and-sidecars", "05", "خوادم MCP والمرافقات", "mcp_config.json وStdio وStreamable HTTP وMCP Apps"),
     ("06-hooks", "06", "الخطافات (Hooks)", "hooks.json وأحداث دورة حياة الوكيل الستة"),
     ("07-plugins", "07", "الإضافات والمتجر", "plugin.json وتعدد الحسابات AGY_ACCOUNT"),
@@ -320,7 +320,7 @@ def build_guide_html() -> str:
     .nav-item:hover, .nav-item.active {{ background: var(--surface-2); text-decoration: none; color: var(--accent); }}
     .nav-num {{ font-weight: 700; color: var(--accent); min-width: 1.5rem; }}
     .nav-check {{ margin-right: auto; color: var(--success); font-weight: 700; }}
-    .content {{ max-width: 920px; width: 100%; margin: 0 auto; padding: 2rem 2rem 5rem; }}
+    .content {{ max-width: 920px; width: 100%; min-width: 0; margin: 0 auto; padding: 2rem 2rem 5rem; }}
     .doc-section {{ display: none; }}
     .doc-section.active {{ display: block; }}
     .section-toolbar {{ display: flex; justify-content: flex-end; margin-bottom: 1rem; }}
@@ -332,6 +332,7 @@ def build_guide_html() -> str:
       background: var(--surface); border-radius: 8px;
     }}
     .mermaid {{ background: #ffffff; color: #0f172a; padding: 1rem; border-radius: 12px; margin: 1.2rem 0; text-align: center; overflow-x: auto; }}
+    .mermaid svg {{ max-width: 100%; height: auto; }}
     .pager {{ display: flex; justify-content: space-between; margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--border); }}
     .copy-btn {{
       position: absolute; top: 0.5rem; right: 0.5rem; font-size: 0.78rem;
