@@ -11,7 +11,7 @@
 5. **الوحدة 05 — خوادم MCP والمرافقات (`Sidecars`)**: [`05-mcp-and-sidecars/README.md`](05-mcp-and-sidecars/README.md) ✅
 6. **الوحدة 06 — الخطافات (`Hooks`)**: [`06-hooks/README.md`](06-hooks/README.md) ✅
 7. **الوحدة 07 — الإضافات (`Plugins`)**: [`07-plugins/README.md`](07-plugins/README.md) ✅
-8. **الوحدة 08 — المتصفح والبيئة المعزولة (`Sandbox`)**: [`08-browser-and-sandbox/README.md`](08-browser-and-sandbox/README.md) *(قيد البناء)*
+8. **الوحدة 08 — المتصفح والبيئة المعزولة (`Sandbox`)**: [`08-browser-and-sandbox/README.md`](08-browser-and-sandbox/README.md) ✅
 9. **الوحدة 09 — مسارات العمل والأتمتة**: [`09-workflows-and-automation/README.md`](09-workflows-and-automation/README.md) *(قيد البناء)*
 10. **الوحدة 10 — الواجهات، `agy` CLI و`Python SDK`**: [`10-cli-and-sdk/README.md`](10-cli-and-sdk/README.md) *(قيد البناء)*
 
