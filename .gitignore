@@ -1,0 +1,24 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python & Build Artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Generated Outputs (Site / EPUB)
+site/
+site-en/
+*.epub
+
+# Local Secrets
+.env
+.env.local
+mcp_config.local.json
