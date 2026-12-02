@@ -8,7 +8,7 @@
 2. **الوحدة 02 — القواعد والذاكرة**: [`02-rules-and-memory/README.md`](02-rules-and-memory/README.md) ✅
 3. **الوحدة 03 — المهارات (`Skills`)**: [`03-skills/README.md`](03-skills/README.md) ✅
 4. **الوحدة 04 — الوكلاء الفرعيون والأسراب**: [`04-subagents-and-swarms/README.md`](04-subagents-and-swarms/README.md) ✅
-5. **الوحدة 05 — خوادم MCP والمرافقات (`Sidecars`)**: [`05-mcp-and-sidecars/README.md`](05-mcp-and-sidecars/README.md) *(قيد البناء)*
+5. **الوحدة 05 — خوادم MCP والمرافقات (`Sidecars`)**: [`05-mcp-and-sidecars/README.md`](05-mcp-and-sidecars/README.md) ✅
 6. **الوحدة 06 — الخطافات (`Hooks`)**: [`06-hooks/README.md`](06-hooks/README.md) *(قيد البناء)*
 7. **الوحدة 07 — الإضافات (`Plugins`)**: [`07-plugins/README.md`](07-plugins/README.md) *(قيد البناء)*
 8. **الوحدة 08 — المتصفح والبيئة المعزولة (`Sandbox`)**: [`08-browser-and-sandbox/README.md`](08-browser-and-sandbox/README.md) *(قيد البناء)*
