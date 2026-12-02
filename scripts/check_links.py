@@ -10,10 +10,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 CODE_FENCE_RE = re.compile(r"```.*?```", flags=re.DOTALL)
+INLINE_CODE_RE = re.compile(r"`[^`\n]+`")
 
 
 def check_file(md_path: Path) -> list[str]:
     text = CODE_FENCE_RE.sub("", md_path.read_text(encoding="utf-8"))
+    text = INLINE_CODE_RE.sub("", text)
     errors: list[str] = []
     for raw_target in LINK_RE.findall(text):
         target = raw_target.strip().split()[0]
