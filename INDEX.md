@@ -5,7 +5,7 @@
 ## الوحدات الأساسية
 
 1. **الوحدة 01 — أوامر الـ Slash**: [`01-slash-commands/README.md`](01-slash-commands/README.md) ✅
-2. **الوحدة 02 — القواعد والذاكرة**: [`02-rules-and-memory/README.md`](02-rules-and-memory/README.md) *(قيد البناء)*
+2. **الوحدة 02 — القواعد والذاكرة**: [`02-rules-and-memory/README.md`](02-rules-and-memory/README.md) ✅
 3. **الوحدة 03 — المهارات (`Skills`)**: [`03-skills/README.md`](03-skills/README.md) *(قيد البناء)*
 4. **الوحدة 04 — الوكلاء الفرعيون والأسراب**: [`04-subagents-and-swarms/README.md`](04-subagents-and-swarms/README.md) *(قيد البناء)*
 5. **الوحدة 05 — خوادم MCP والمرافقات (`Sidecars`)**: [`05-mcp-and-sidecars/README.md`](05-mcp-and-sidecars/README.md) *(قيد البناء)*
