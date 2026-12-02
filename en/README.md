@@ -1,8 +1,21 @@
-# Practical Antigravity Guide (`antigravity-howto`)
+<div align="center">
+  <img src="../assets/logo.svg" alt="Antigravity How-To Logo" width="96" height="96" />
+  <h1>Practical Antigravity Guide (<code>antigravity-howto</code>)</h1>
+  <p><strong>A structured, hands-on guide to mastering Google Antigravity (<code>agy</code>)</strong> — from slash commands, rules, and skills to subagents, swarms, MCP servers, hooks, automation, and <code>agy CLI</code> / <code>Python SDK</code>.</p>
 
-> **A structured, hands-on guide to mastering Google Antigravity (`agy`)** — from slash commands, rules, and skills to subagents, swarms, MCP servers, hooks, automation, and `agy CLI` / `Python SDK`.
+  <p>
+    <a href="https://yasser-forge.github.io/antigravity-howto/en/"><img src="https://img.shields.io/badge/Live_Site-GitHub_Pages-1A73E8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Site"></a>
+    <a href="https://yasser-forge.github.io/antigravity-howto/"><img src="https://img.shields.io/badge/النسخة_العربية-Live-6366F1?style=for-the-badge" alt="Arabic Edition"></a>
+    <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License"></a>
+  </p>
 
-*[النسخة العربية (Arabic)](../README.md)*
+  <p>
+    <a href="https://yasser-forge.github.io/antigravity-howto/en/">🌐 English Website</a> •
+    <a href="https://yasser-forge.github.io/antigravity-howto/">🌍 الموقع العربي</a> •
+    <a href="https://yasser-forge.github.io/antigravity-howto/en/antigravity-howto-guide-en.epub">📘 Download EPUB (EN)</a> •
+    <a href="https://yasser-forge.github.io/antigravity-howto/antigravity-howto-guide-ar.epub">📖 تحميل EPUB (عربي)</a>
+  </p>
+</div>
 
 ---
 
@@ -28,6 +41,7 @@
 - [**Full Index (`INDEX.md`)**](INDEX.md)
 - [**Learning Roadmap (`LEARNING-ROADMAP.md`)**](LEARNING-ROADMAP.md)
 - [**Quick Reference (`QUICK_REFERENCE.md`)**](QUICK_REFERENCE.md)
+- [**Arabic Edition (`../README.md`)**](../README.md)
 
 ## License
 

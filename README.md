@@ -1,6 +1,21 @@
-# دليل Antigravity العملي (`antigravity-howto`)
+<div align="center">
+  <img src="assets/logo.svg" alt="Antigravity How-To Logo" width="96" height="96" />
+  <h1>دليل Antigravity العملي (<code>antigravity-howto</code>)</h1>
+  <p><strong>دليل عملي تفاعلي ومنظّم لإتقان Google Antigravity (<code>agy</code>)</strong> — من أوامر الـ Slash والقواعد والمهارات، إلى الوكلاء الفرعيين، الأسراب (<code>Swarms</code>)، بروتوكول MCP، الأتمتة، و<code>agy CLI</code> / <code>Python SDK</code>.</p>
 
-> **دليل عملي تفاعلي ومنظّم لإتقان Google Antigravity (`agy`)** — من أوامر الـ Slash والقواعد والمهارات، إلى الوكلاء الفرعيين، الأسراب (`Swarms`)، بروتوكول MCP، الأتمتة، و`agy CLI` / `Python SDK`.
+  <p>
+    <a href="https://yasser-forge.github.io/antigravity-howto/"><img src="https://img.shields.io/badge/الموقع_الحي-GitHub_Pages-1A73E8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Site"></a>
+    <a href="https://yasser-forge.github.io/antigravity-howto/en/"><img src="https://img.shields.io/badge/English_Edition-Live-6366F1?style=for-the-badge" alt="English Edition"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License"></a>
+  </p>
+
+  <p>
+    <a href="https://yasser-forge.github.io/antigravity-howto/">🌐 تصفح الموقع العربي</a> •
+    <a href="https://yasser-forge.github.io/antigravity-howto/en/">🌍 English Website</a> •
+    <a href="https://yasser-forge.github.io/antigravity-howto/antigravity-howto-guide-ar.epub">📖 تحميل EPUB (عربي)</a> •
+    <a href="https://yasser-forge.github.io/antigravity-howto/en/antigravity-howto-guide-en.epub">📘 Download EPUB (EN)</a>
+  </p>
+</div>
 
 ---
 
@@ -33,6 +48,7 @@
 - [**خارطة التعلم (`LEARNING-ROADMAP.md`)**](LEARNING-ROADMAP.md) — مسار مقترح حسب مستواك (مبتدئ، متقدم، قائد فريق).
 - [**المرجع السريع (`QUICK_REFERENCE.md`)**](QUICK_REFERENCE.md) — ورقة غش سريعة للأوامر والمسارات والملفات.
 - [**دليل الأسلوب (`STYLE_GUIDE.md`)**](STYLE_GUIDE.md) — المعايير والمصطلحات المعتمدة في المشروع.
+- [**النسخة الإنجليزية (`en/README.md`)**](en/README.md) — English Edition.
 
 ---
 

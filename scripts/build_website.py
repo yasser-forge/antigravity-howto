@@ -6,6 +6,7 @@ from __future__ import annotations
 import html
 import json
 import re
+import shutil
 from pathlib import Path
 
 import markdown
@@ -369,6 +370,7 @@ def build_index_html(cfg: dict) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{html.escape(cfg['title_index'])}</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -556,6 +558,7 @@ def build_guide_html(cfg: dict) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{html.escape(cfg['title_guide'])}</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -809,9 +812,12 @@ def build_guide_html(cfg: dict) -> str:
 
 
 def main() -> None:
+    logo_src = ROOT / "assets" / "logo.svg"
     for lang, cfg in LANG_CONFIG.items():
         out_dir: Path = cfg["out_dir"]
         out_dir.mkdir(parents=True, exist_ok=True)
+        if logo_src.exists():
+            shutil.copy2(logo_src, out_dir / "logo.svg")
         (out_dir / "index.html").write_text(build_index_html(cfg), encoding="utf-8")
         (out_dir / "guide.html").write_text(build_guide_html(cfg), encoding="utf-8")
         print(f"Built {lang} website in {out_dir}")
